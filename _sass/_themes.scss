@@ -95,17 +95,23 @@
   font-display: swap;
 }
 
-/*
- * Self-hosted lightweight Noto Serif SC subset for Chinese name,
- * ensuring authentic Songti serif renders flawlessly on iOS / Safari.
- */
+/* Academic Han Serif SC is a renamed, self-hosted subset of Adobe Source Han Serif SC. */
 @font-face {
-  font-family: "Noto Serif SC";
-  src: url("../fonts/noto-serif-sc/noto-serif-sc-name.woff2") format("woff2");
+  font-family: "Academic Han Serif SC";
+  src: url("../fonts/academic-han-serif-sc/regular.woff2") format("woff2");
   font-style: normal;
-  font-weight: 400 700;
+  font-weight: 400;
   font-display: swap;
-  unicode-range: U+502a, U+57f9, U+6d0b;
+  unicode-range: U+3000-303F, U+3400-9FFF, U+F900-FAFF, U+FF00-FFEF, U+20000-323AF;
+}
+
+@font-face {
+  font-family: "Academic Han Serif SC";
+  src: url("../fonts/academic-han-serif-sc/bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+3000-303F, U+3400-9FFF, U+F900-FAFF, U+FF00-FFEF, U+20000-323AF;
 }
 
 /* Used to set the size for <em> */
@@ -116,7 +122,8 @@ $paragraph-indent           : false; // true, false (default)
 $indent-var                 : 1.3em;
 
 /* System typefaces */
-$serif                      : "Libertinus Serif", "Linux Libertine", Georgia, "Times New Roman", serif;
+$chinese-serif              : "Academic Han Serif SC", "Songti SC", "STSong", "SimSun";
+$serif                      : "Libertinus Serif", "Linux Libertine", Georgia, "Times New Roman", $chinese-serif, serif;
 $sans-serif                 : -apple-system, ".SFNSText-Regular", "San Francisco", "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
 $monospace                  : Monaco, Consolas, "Lucida Console", monospace;
 $heading-font               : "Alegreya", $serif;
