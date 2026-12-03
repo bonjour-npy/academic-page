@@ -19,7 +19,7 @@ Peiyang Ni 的学术主页，基于 Jekyll（AcademicPages / Minimal Mistakes）
 
 主页使用 `homepage: true` 和 `author_profile: false`，将个人信息融入正文顶部；其他页面沿用原布局。调整顶部介绍区或导航时，同时检查窄屏、深色模式和栏目跳转位置。
 
-中文字体 `Academic Han Serif SC` 是 Adobe [思源宋体简体版](https://github.com/adobe-fonts/source-han-serif/releases/tag/2.003R) 的自托管 WOFF2 子集，许可证和字形文件位于 `assets/fonts/academic-han-serif-sc/`。新增汉字后，可从原字体补进子集；未覆盖的字符会使用系统中文字体。
+中文优先使用访客设备上的 `Songti SC`（宋体-简）。设备缺少该字体时，网站按需加载 Adobe [思源宋体简体版](https://github.com/adobe-fonts/source-han-serif/releases/tag/2.003R) 的 WOFF2 子集 `Academic Han Serif SC`。许可证和字形文件位于 `assets/fonts/academic-han-serif-sc/`。新增汉字后，可从原字体补进子集；未覆盖的字符会使用其他系统中文字体。
 
 ## 本地预览主页
 
