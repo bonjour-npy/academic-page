@@ -210,7 +210,13 @@ body.homepage {
     border-left: 1px solid var(--global-dark-border-color);
     font-size: 0.88em;
     font-weight: 400;
-    font-family: $chinese-serif, serif !important;
+    // Use a device's Song/Ming faces before fetching the webfont.
+    font-family:
+      "Songti SC", "STSong", "SimSong", "SimSun", "NSimSun",
+      "Noto Serif CJK SC", "Noto Serif SC", "Source Han Serif SC", "Source Han Serif CN",
+      "AR PL UMing CN", "AR PL SungtiL GB",
+      "Songti TC", "PMingLiU", "MingLiU", "Noto Serif CJK TC", "Noto Serif TC",
+      "Academic Han Serif SC", serif !important;
   }
 
   &__pronunciation {
