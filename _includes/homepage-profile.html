@@ -17,7 +17,7 @@
   </div>
   <p class="profile-intro__details">
     <span>{{ profile.bio }}</span>
-    {% if profile.employer %}<a href="https://en.uestc.edu.cn/"><i class="fa-solid fa-building-columns" aria-hidden="true"></i> {% if profile.employer == 'UESTC' %}University of Electronic Science and Technology of China{% else %}{{ profile.employer }}{% endif %}</a>{% endif %}
+    {% if profile.employer %}<a href="https://en.uestc.edu.cn/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-building-columns" aria-hidden="true"></i> {% if profile.employer == 'UESTC' %}University of Electronic Science and Technology of China{% else %}{{ profile.employer }}{% endif %}</a>{% endif %}
   </p>
 </header>
 {{ include.biography }}

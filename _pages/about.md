@@ -15,11 +15,11 @@ redirect_from:
 <section id="biography" class="home-section home-section--first profile-intro__biography" aria-label="Introduction">
   <p>
     I am a Master's student in Computer Science at the
-    <a href="https://en.uestc.edu.cn/">University of Electronic Science and Technology of China (UESTC)</a>,
-    advised by Prof. <a href="https://feinanshan.github.io/">Ping Hu</a> and
-    Prof. <a href="https://scholar.google.com/citations?user=-bk1CrcAAAAJ">Xiaofeng Zhu</a>.
+    <a href="https://en.uestc.edu.cn/" target="_blank" rel="noopener noreferrer">University of Electronic Science and Technology of China (UESTC)</a>,
+    advised by Prof. <a href="https://feinanshan.github.io/" target="_blank" rel="noopener noreferrer">Ping Hu</a> and
+    Prof. <a href="https://scholar.google.com/citations?user=-bk1CrcAAAAJ" target="_blank" rel="noopener noreferrer">Xiaofeng Zhu</a> (IEEE Fellow).
     Previously, I received my B.Eng. in Computer Science from
-    <a href="https://www.guet.edu.cn/">Guilin University of Electronic Technology (GUET)</a>.
+    <a href="https://www.guet.edu.cn/" target="_blank" rel="noopener noreferrer">Guilin University of Electronic Technology (GUET)</a>.
   </p>
   <p>
     My research focuses on image generation with diffusion and flow models, and physics-informed generative modeling for high-fidelity 3D perception. I am particularly interested in LiDAR sensing and measurement formation, as well as realistic generation and restoration under adverse weather. Additionally, I am broadly interested in and open to exploring world models and robotics.
@@ -37,16 +37,25 @@ redirect_from:
   {% include homepage-profile.html biography=biography %}
 </div>
 
+<section id="news" class="home-section" aria-labelledby="news-title">
+  <h2 id="news-title">News</h2>
+  <ul class="news-list" tabindex="0" aria-labelledby="news-title">
+    <li><time datetime="2026-10">Oct 2026</time> · Received the <strong>National Scholarship for Graduate Students</strong>.</li>
+    <li><time datetime="2026-02">Feb 2026</time> · Our <a href="#sid">SiD</a> paper was accepted by <strong>CVPR’26</strong>.</li>
+    <li><time datetime="2023-09">Sep 2023</time> · Received the <strong>National Scholarship for Undergraduate Students</strong>.</li>
+  </ul>
+</section>
+
 <section id="publications" class="home-section" aria-labelledby="publications-title">
   <h2 id="publications-title">Publications</h2>
 
-  <article class="publication-card">
-    <a class="publication-card__media" href="https://openaccess.thecvf.com/content/CVPR2026/html/Ni_Structure-to-Intensity_Diffusion_for_Adverse-Weather_LiDAR_Generation_CVPR_2026_paper.html" aria-label="Open the SiD paper">
+  <article id="sid" class="publication-card">
+    <a class="publication-card__media" href="https://openaccess.thecvf.com/content/CVPR2026/html/Ni_Structure-to-Intensity_Diffusion_for_Adverse-Weather_LiDAR_Generation_CVPR_2026_paper.html" target="_blank" rel="noopener noreferrer" aria-label="Open the SiD paper">
       <img src="{{ site.baseurl }}/images/sid-overview.png" alt="Overview of Structure-to-Intensity Diffusion and Real-Prior Weather Simulation" loading="lazy">
     </a>
     <div class="publication-card__body">
       <h3 class="publication-card__title">
-        <a href="https://openaccess.thecvf.com/content/CVPR2026/html/Ni_Structure-to-Intensity_Diffusion_for_Adverse-Weather_LiDAR_Generation_CVPR_2026_paper.html">Structure-to-Intensity Diffusion for Adverse-Weather LiDAR Generation</a>
+        <a href="https://openaccess.thecvf.com/content/CVPR2026/html/Ni_Structure-to-Intensity_Diffusion_for_Adverse-Weather_LiDAR_Generation_CVPR_2026_paper.html" target="_blank" rel="noopener noreferrer">Structure-to-Intensity Diffusion for Adverse-Weather LiDAR Generation</a>
       </h3>
       <p class="publication-card__authors">
         <strong>Peiyang Ni</strong>, Longyu Yang, Lu Zhang, Kuniaki Saito, Yap-Peng Tan, Fumin Shen,
@@ -59,7 +68,7 @@ redirect_from:
         A physics-grounded diffusion framework that explicitly factorizes LiDAR generation by reconstructing 3D geometric structure first and generating reflectance intensity conditioned on recovered geometry, supported by real-prior adverse-weather simulation.
       </p>
       <div class="publication-links" aria-label="Publication resources">
-        <a class="publication-link" href="https://openaccess.thecvf.com/content/CVPR2026/html/Ni_Structure-to-Intensity_Diffusion_for_Adverse-Weather_LiDAR_Generation_CVPR_2026_paper.html">
+        <a class="publication-link" href="https://openaccess.thecvf.com/content/CVPR2026/html/Ni_Structure-to-Intensity_Diffusion_for_Adverse-Weather_LiDAR_Generation_CVPR_2026_paper.html" target="_blank" rel="noopener noreferrer">
           <i class="fa-solid fa-file-lines" aria-hidden="true"></i> Paper
         </a>
         <span class="publication-link publication-link--disabled" aria-disabled="true" title="Coming soon">
@@ -113,7 +122,7 @@ redirect_from:
           <h4>University of Electronic Science and Technology of China</h4>
           <span class="experience-item__date">2024–2027 (expected)</span>
         </div>
-        <p class="experience-item__role">M.Eng. in Computer Science · Advisors: Prof. <a href="https://feinanshan.github.io/">Ping Hu</a> and Prof. <a href="https://scholar.google.com/citations?user=-bk1CrcAAAAJ">Xiaofeng Zhu</a></p>
+        <p class="experience-item__role">M.Eng. in Computer Science · Advisors: Prof. <a href="https://feinanshan.github.io/" target="_blank" rel="noopener noreferrer">Ping Hu</a> and Prof. <a href="https://scholar.google.com/citations?user=-bk1CrcAAAAJ" target="_blank" rel="noopener noreferrer">Xiaofeng Zhu</a> (IEEE Fellow)</p>
         <p>GPA: 3.98 / 4.00 ｜ <strong>National Scholarship</strong> ｜ Outstanding Graduate</p>
       </div>
     </article>

@@ -411,7 +411,7 @@ body.homepage {
   scroll-margin-top: var(--homepage-anchor-offset, 5.5rem);
   padding: 1.45rem 0 0;
 
-  &#publications {
+  &#news {
     padding-top: 0.7rem;
   }
 
@@ -454,7 +454,38 @@ body.homepage {
   text-underline-offset: 0.12em;
 }
 
+.news-list {
+  --news-item-gap: 0.32rem;
+  margin: 0;
+  padding-inline-start: 1.25em;
+  list-style: disc outside;
+  font-size: var(--homepage-font-body, 0.98rem);
+  line-height: 1.4;
+
+  // Leave a little room for mixed-font line boxes at the five-row cutoff.
+  &:has(> li:nth-child(6)) {
+    max-height: calc(5lh + 5 * var(--news-item-gap));
+    overflow-y: auto;
+  }
+
+  li {
+    margin: 0;
+
+    & + li {
+      margin-top: var(--news-item-gap);
+    }
+  }
+
+  time {
+    color: var(--global-text-color-light);
+    font-size: var(--homepage-font-secondary, 0.9rem);
+    font-variant-numeric: lining-nums tabular-nums;
+    white-space: nowrap;
+  }
+}
+
 .publication-card {
+  scroll-margin-top: var(--homepage-anchor-offset, 5.5rem);
   display: grid;
   grid-template-columns: minmax(200px, 31%) minmax(0, 1fr);
   gap: 1.15rem;
